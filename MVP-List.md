@@ -39,7 +39,7 @@ Cabiner, a Airbnb clone, is a website for hosts to easily and freely create spot
 
 • Logged in users can only view their own spots.
 
-## BONUS(under research)
+## BONUS (under research)
 
 • Spots search (by location & availability)
 
