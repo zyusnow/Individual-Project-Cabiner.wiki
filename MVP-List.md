@@ -1,4 +1,4 @@
-Cabiner, a Airbnb clone, is a website for hosts to easily and freely create spots to let travellers to book. 
+Cabiner, a Airbnb clone, is a website for hosts to easily and freely create cabin spots to let travellers to book. 
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
