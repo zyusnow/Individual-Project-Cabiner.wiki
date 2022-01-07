@@ -1,1 +1,1 @@
-Welcome to the Individual-Project-Cabiner wiki!
+Welcome to Cabiner Wiki!
