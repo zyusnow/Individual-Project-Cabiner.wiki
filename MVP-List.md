@@ -35,9 +35,9 @@ Cabiner, a Airbnb clone, is a website for hosts to easily and freely create cabi
 
 • Logged in users can book spots.
 
-• Logged in users can edit/delete their own spots.
+• Logged in users can edit/delete their own bookings.
 
-• Logged in users can only view their own spots.
+• Logged in users can only view their own bookings.
 
 ## BONUS (under research)
 
