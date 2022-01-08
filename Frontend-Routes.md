@@ -5,8 +5,6 @@
 **Log in modal**
 displays a log in form
 
-  * POST /api/users
-
   * POST /api/session
 
 ## **/signup**
