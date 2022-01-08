@@ -28,10 +28,14 @@ This page display current spots, as well as navigation bar, button to add a spot
 ## **/spots**
 This page displays spots, as well as navigation bar. Logged in users can add a spot here.
   - POST /spots
+  - GET /spots
 
 ## **/spots/:id**
 This page displays a specific spot that created. On this page, logged in user can like, leave a review, and a link to the host's profile. The user who created the spots can edit and delete the spot on this page.
+  - GET /spots/:id
 
 ## **/users/:id**
+This page display one user's created spots. If
+  - GET /users/:id
 
 
