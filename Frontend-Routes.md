@@ -2,21 +2,21 @@
 
 ## /login
 
-**Log in page**
-This page displays a log in form
+**Log in modal**
+displays a log in form
 
-   * GET /login
+  * POST /api/users
 
-   * POST /login
+  * POST /api/session
 
 ## **/signup**
 
-**Sign up Page**
-This page displays a signup form.
+**Sign up modal**
+displays a signup form.
 
-  * GET /signup
+  * POST /api/users
 
-  * POST /signup
+  * POST /api/session
 
 ## **/**
 **For Logged In Users:**
