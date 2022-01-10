@@ -9,7 +9,7 @@
 | column name   | data type | details                   |
 | ---           | ---       | ---                       |
 | id            | int       | not null, pk, increment   |
-| userName      | varchar   | not null, unique          |
+| username      | varchar   | not null, unique          |
 | email         | varchar   | not null, unique          |
 | hashedPassword      | varchar   | not null            |
 | createdAt    | timestamp | not null                  |
